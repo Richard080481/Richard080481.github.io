@@ -164,6 +164,20 @@ section {
   align-items: center;
 }
 
+.neural-texture-gallery {
+  display: grid;
+  gap: 12px;
+  width: 45%;
+  min-width: 0;
+}
+
+.neural-texture-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
 .project-policy{
   color: #718096;
   font-size: smaller;
@@ -463,6 +477,10 @@ ul {
 }
 
 @media (max-width: 768px) {
+
+  .neural-texture-gallery {
+    width: 100%;
+  }
 
   /* Stack experience rows */
   .experience-container {

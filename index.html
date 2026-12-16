@@ -93,6 +93,10 @@
           <span class="skill-tag">Vulkan</span>
           <span class="skill-tag">CUDA</span>
           <span class="skill-tag">OpenGL</span>
+          <span class="skill-tag">PyTorch</span>
+          <span class="skill-tag">DDP</span>
+          <span class="skill-tag">NCCL</span>
+          <span class="skill-tag">Slurm</span>
           <span class="skill-tag">SPDK</span>
           <span class="skill-tag">Linux kernel</span>
           <span class="skill-tag">Jekyll</span>
@@ -157,7 +161,7 @@
           </div>
 
           <div class="role">
-            <p class="title">CS1307 Discrete Mathematics <span class="dates">(Spring 2022)</span></p>
+            <p class="title">CS1307 Discrete Mathematics <span class="dates">(Spring 2023)</span></p>
             <ul>
               <li>Course lecturer: Prof. <element class="prof"><a href="https://ictalab.github.io/resume.html" target="_blank">Yi-Chung Chen</a></element></li>
               <li>Designed practice problems and provided tutoring support</li>
@@ -183,7 +187,42 @@
     </section>
 
     <section class="projects">
-      <h2>Research & Project</h2>
+      <h2>Research & Projects</h2>
+
+      <div class="project">
+        <div class="project-header">
+          <div class="project-info">
+            <h3>Scalable Neural Textures
+              <a href="https://github.com/Richard080481/scalable-neural-textures" target="_blank" rel="noopener noreferrer">
+                <img loading="lazy" src="assets/github.webp" class="inline-icon" alt="GitHub">
+              </a>
+            </h3>
+            <p class="project-meta">
+              <span class="author">Yung-Hsiang Wang</span>
+              <br>
+              <span class="date">Nov. 2026</span>
+            </p>
+            <ul>
+              <li>Tech Stack: Python, PyTorch, DDP, NCCL, Slurm</li>
+              <li>Built a distributed neural texture training pipeline with a learnable feature atlas and CNN renderer across 1–4 NVIDIA A40 GPUs.</li>
+              <li>Reduced single-GPU training step time by 22.7% through mixed precision, fused Adam, and execution optimizations.</li>
+              <li>Achieved 1.19× speedup on four GPUs at a fixed global batch of 64, while identifying communication bottlenecks in smaller workloads.</li>
+            </ul>
+          </div>
+          <div class="neural-texture-gallery">
+            <a href="https://github.com/Richard080481/scalable-neural-textures/blob/main/docs/assets/showcase/sunset.gif" target="_blank" rel="noopener noreferrer">
+              <img loading="lazy" decoding="async" src="assets/neural_texture_sunset.webp"
+                alt="Sunset neural texture training: ground truth, prediction, reconstruction error, and learned features"
+                width="640" height="174">
+            </a>
+            <a href="https://github.com/Richard080481/scalable-neural-textures/blob/main/docs/assets/showcase/campus.gif" target="_blank" rel="noopener noreferrer">
+              <img loading="lazy" decoding="async" src="assets/neural_texture_campus.webp"
+                alt="Campus neural texture training: ground truth, prediction, reconstruction error, and learned features"
+                width="640" height="174">
+            </a>
+          </div>
+        </div>
+      </div>
 
       <div class="project">
         <div class="project-header">
@@ -325,7 +364,7 @@
               <span class="date">Jan. 2026 - May. 2026</span>
             </p>
             <ul>
-              <li>Tech Stack: Vulkan, OpenGL, Computer Animation, GPU Computing</li>
+              <li>Tech Stack: Unity, C#</li>
               <li>Created multiple game prototypes in Unity using C# scripting.</li>
               <li>Implemented core gameplay mechanics and UI elements for each prototype.</li>
             </ul>
