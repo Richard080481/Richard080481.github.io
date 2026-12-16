@@ -97,6 +97,8 @@ h3 {
 /* Social Icons */
 .social-icons {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 12px;
   margin-bottom: 20px;
 }
@@ -137,6 +139,22 @@ h3 {
 .social-icon:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.resume-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.resume-link img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
 }
 
 /* Section Styles */
