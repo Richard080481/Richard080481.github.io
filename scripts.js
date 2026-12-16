@@ -32,3 +32,35 @@ async function fetchLatestCommit() {
 
 // Fetch the latest commit when the page loads
 fetchLatestCommit();
+
+// Attach offscreen video sources only when they approach the viewport.
+function initializeLazyVideos() {
+    const videos = Array.from(document.querySelectorAll('video')).filter((video) =>
+        video.querySelector('source[data-src]')
+    );
+    const loadVideo = (video) => {
+        video.querySelectorAll('source[data-src]').forEach((source) => {
+            source.src = source.dataset.src;
+            source.removeAttribute('data-src');
+        });
+        video.load();
+    };
+
+    if (!('IntersectionObserver' in window)) {
+        videos.forEach(loadVideo);
+        return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                observer.unobserve(entry.target);
+                loadVideo(entry.target);
+            }
+        });
+    }, { rootMargin: '300px' });
+
+    videos.forEach((video) => observer.observe(video));
+}
+
+initializeLazyVideos();

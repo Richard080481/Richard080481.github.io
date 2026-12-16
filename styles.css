@@ -183,7 +183,8 @@ section {
   min-width: 0;
 }
 
-.neural-texture-gallery img {
+.neural-texture-gallery img,
+.neural-texture-gallery video {
   display: block;
   width: 100%;
   height: auto;
