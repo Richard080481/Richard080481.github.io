@@ -141,20 +141,14 @@ h3 {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.resume-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 10px;
-  border: 1px solid currentColor;
-  border-radius: 8px;
-  font-weight: 500;
+.social-icons .resume {
+  padding: 8px;
+  background-color: #960039;
 }
 
-.resume-link img {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
+.social-icon.resume .icon {
+  border-radius: 0;
+  filter: brightness(0) invert(1);
 }
 
 /* Section Styles */
