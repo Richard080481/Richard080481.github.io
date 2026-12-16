@@ -492,6 +492,51 @@ ul {
 
 @media (max-width: 768px) {
 
+  .profile {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .project-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .project-header > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .project-info {
+    flex: auto;
+    margin-right: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .project-link {
+    margin-top: 4px;
+    margin-bottom: 4px;
+    white-space: nowrap;
+  }
+
+  .project-header > a {
+    display: block;
+    align-self: center;
+  }
+
+  .project-header img:not(.inline-icon),
+  .project-header video,
+  .project-header iframe {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .project-header video {
+    display: block;
+    margin: 0 auto;
+  }
+
   .neural-texture-gallery {
     width: 100%;
   }
@@ -527,12 +572,14 @@ ul {
     gap: 8px;
   }
 
-  .synthesis-container video,
-  .synthesis-container img {
+  .synthesis-container > a {
     flex: 1 1 45%;
-    min-width: 100px;
+    min-width: 0;
     max-width: 100%;
-    height: auto;
+  }
+
+  .synthesis-container img {
+    margin: 0 auto;
   }
 
   /* SPDK / wave images */
@@ -542,14 +589,8 @@ ul {
     margin: 8px 0;
   }
 
-  /* CUDA gifs: wrap into rows */
-  .project-header {
-    flex-wrap: wrap;
-  }
-
   .CudaParticleSimulation-gif {
-    max-width: calc(33% - 8px);
-    min-width: 80px;
+    width: 280px;
   }
 
   /* Ray tracer: 2×2 on tablet */
@@ -589,8 +630,7 @@ ul {
     align-items: center;
   }
 
-  .synthesis-container video,
-  .synthesis-container img {
+  .synthesis-container > a {
     flex: unset;
     width: 100%;
     max-width: 280px;
